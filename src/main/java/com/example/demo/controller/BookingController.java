@@ -64,3 +64,4 @@ public class BookingController {
         return service.getServerStatus();
     }
 }
+
