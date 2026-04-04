@@ -121,7 +121,11 @@
   <div class="group all-group">
     <h3>📋 Toàn bộ lịch sử Log</h3>
     <div id="all"></div>
+<<<<<<< HEAD
 </div>
+=======
+  </div>
+>>>>>>> 3b291847d783b39b98aea54d77ac9820dbfc83eb
 
   <script>
   const servers = [
@@ -141,6 +145,13 @@
       name: "Server 1",
       url: "https://demo2-75m2.onrender.com"
     },
+
+
+    {
+      name: "Server 2",
+      url: "https://dientoanck2.onrender.com"
+    },
+
    
   ];
 
@@ -210,7 +221,11 @@
             }
           });
         } catch (err) {
+<<<<<<< HEAD
 const msg = `<div class="log error-log">❌ [${server.name}] Lỗi: ${err.message}</div>`;
+=======
+          const msg = `<div class="log error-log">❌ [${server.name}] Lỗi: ${err.message}</div>`;
+>>>>>>> 3b291847d783b39b98aea54d77ac9820dbfc83eb
           errorLogs.unshift(msg);
           allLogs.unshift(msg);
         }
@@ -228,7 +243,14 @@ const msg = `<div class="log error-log">❌ [${server.name}] Lỗi: ${err.messag
     document.getElementById("lastUpdate").innerText = "Cập nhật: " + new Date().toLocaleTimeString("vi-VN");
   }
 
+<<<<<<< HEAD
   window.onload = () => { loadLog(); setInterval(loadLog, 100000); };
 </script>
 </body>
 </html>
+=======
+  window.onload = () => { loadLog(); setInterval(loadLog, 16000); };
+</script>
+</body>
+</html>
+>>>>>>> 3b291847d783b39b98aea54d77ac9820dbfc83eb
