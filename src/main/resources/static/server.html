@@ -221,11 +221,7 @@
             }
           });
         } catch (err) {
-<<<<<<< HEAD
 const msg = `<div class="log error-log">❌ [${server.name}] Lỗi: ${err.message}</div>`;
-=======
-          const msg = `<div class="log error-log">❌ [${server.name}] Lỗi: ${err.message}</div>`;
->>>>>>> 3b291847d783b39b98aea54d77ac9820dbfc83eb
           errorLogs.unshift(msg);
           allLogs.unshift(msg);
         }
@@ -243,14 +239,7 @@ const msg = `<div class="log error-log">❌ [${server.name}] Lỗi: ${err.messag
     document.getElementById("lastUpdate").innerText = "Cập nhật: " + new Date().toLocaleTimeString("vi-VN");
   }
 
-<<<<<<< HEAD
   window.onload = () => { loadLog(); setInterval(loadLog, 100000); };
 </script>
 </body>
 </html>
-=======
-  window.onload = () => { loadLog(); setInterval(loadLog, 16000); };
-</script>
-</body>
-</html>
->>>>>>> 3b291847d783b39b98aea54d77ac9820dbfc83eb
